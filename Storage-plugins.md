@@ -1,6 +1,7 @@
 ### storage_file
 json config:  
 ```
+"type": "storage_file",
 "debug": true,
 "overwrite": false,
 "format:description": "strftime",
