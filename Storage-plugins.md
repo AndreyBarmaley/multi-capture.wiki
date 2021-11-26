@@ -1,1 +1,23 @@
-333
+### storage_file
+json config:  
+```
+"debug": true,
+"overwrite": false,
+"format:description": "strftime",
+"format": "/var/tmp/%Y%m%d_%H%M%S.png"
+```
+
+description:  
+this plugin saves the image.
+
+### storage_script
+json config:  
+```
+"type": "storage_script",
+"debug": false,
+"exec": "/path/to/script-store.sh",
+"image": "/path/to/capture-store.ppm"
+```
+
+description:  
+this plugin saves the image and runs the script with the parameter as image file.
