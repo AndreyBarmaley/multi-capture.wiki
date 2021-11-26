@@ -1,0 +1,45 @@
+json format:  
+```
+{
+"display:fullscreen": false,
+"display:geometry": [ 1024, 768 ],
+"font:file": "defaultfont.ttf",
+"font:size": "16",
+"font:blend": "false",
+
+"gallery": {
+    "position": [ 10, 10, 160, 748 ],
+    "background": "navy"
+  },
+
+"windows": [
+    {
+      "label:name": "input1",
+      "label:color": "yellow",
+      "position": [ 180, 10, 834, 748 ],
+      "capture": "cap_video0",
+      "storage": "stor_video0"
+    }
+  ],
+
+"plugins": [
+    {
+      "name": "cap_video0",
+      "type": "capture_ffmpeg",
+      "debug": false,
+      "device": "/dev/video0",
+      "format": "video4linux2",
+      "tick": 30,
+      "scale": true
+    },
+    {
+      "name": "stor_video0",
+      "type": "storage_file",
+      "debug":  false,
+      "format:description": "strftime",
+      "format": "/var/tmp/input1/%Y%m%d_%H%M%S.png",
+      "signals":  [ "mouse:click" ]
+    }
+  ]
+}
+```
