@@ -1,1 +1,33 @@
-222
+### signal_input_event
+json config:  
+```
+"type": "signal_input_event",
+"debug": true,
+"device": "/dev/input/event15",
+"delay": 100,
+"event:type": 1,
+"event:code": 288,
+"event:value": -1,
+"signal": "signal_input_joystick"
+```
+
+description:  
+this plugin creates a signal from the Linux inputs.
+
+### signal_dbus_event
+json config:  
+```
+"type": "signal_dbus_event",
+"debug": true,
+"delay": 100,
+"signal": "signal_dbus_test1",
+"dbus:system": true,
+"dbus:name": "org.test.dbus",
+"dbus:object": "/org/test/dbus/object",
+"dbus:interface": "org.test.dbus.interface",
+"dbus:autostart": "run_service",
+"dbus:signal": "take_snapshot"
+```
+
+description:  
+this plugin creates a signal from the dbus.
