@@ -1,7 +1,7 @@
 ### system signals  
 - "mouse:click"
-- "key:<key name>"
-- "tick:<number ms>"
+- "key:[key name]"
+- "tick:[number ms]"
 
 ### signal_input_event
 json config:  
