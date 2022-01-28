@@ -34,4 +34,8 @@ json config:
 ```
 
 description:  
-this plugin creates a signal from the dbus.
+this plugin creates a signal from the dbus:  
+```
+dbus-send --type=signal \
+          --dest=org.test.dbus /org/test/dbus/object org.test.dbus.take_snapshot
+```
