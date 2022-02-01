@@ -9,7 +9,7 @@ json config:
 ```
 
 description:  
-this plugin saves the image. service words also works (${uid, ${pid}, ${user}, ${home}, ${label}).
+this plugin saves the image. service words also works: ${uid, ${pid}, ${user}, ${home}, ${label}.
 
 ### storage_script
 json config:  
