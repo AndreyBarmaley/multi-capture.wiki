@@ -53,6 +53,20 @@ json config:
 description:  
 this plugin is used to get images from FlyCaplture API.
 
+### capture_decklink
+json config:  
+```
+"type": "capture_decklink",
+"debug": false,
+"tick": 50,
+"device": 0,
+"connection": "hdmi",
+"scale": true
+```
+
+description:  
+this plugin is used to get images from DeckLink API.
+
 ### capture_image
 json config:  
 ```
