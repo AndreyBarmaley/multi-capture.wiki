@@ -14,7 +14,8 @@ json format:
 
 "gallery": {
     "position": [ 10, 10, 160, 748 ],
-    "background": "navy"
+    "background": "navy",
+    "label:hide": false
   },
 
 "windows": [
@@ -22,8 +23,7 @@ json format:
       "label:name": "input1",
       "label:color": "yellow",
       "position": [ 180, 10, 834, 748 ],
-      "capture": "cap_video0",
-      "storage": "stor_video0"
+      "plugins": [ "cap_video0", "stor_video0" ]
     }
   ],
 
