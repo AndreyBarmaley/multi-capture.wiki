@@ -29,7 +29,7 @@ json config:
 "dbus:name": "org.test.dbus",
 "dbus:object": "/org/test/dbus/object",
 "dbus:interface": "org.test.dbus.interface",
-"dbus:autostart": "run_service",
+"#dbus:autostart": "run_service",
 "dbus:signals": [ "take_snapshot1", "take_snapshot2", "take_snapshot3" ]
 ```
 
@@ -39,3 +39,4 @@ this plugin creates a signal from the dbus:
 dbus-send --system --type=signal \
           --dest=org.test.dbus /org/test/dbus/object org.test.dbus.take_snapshot1
 ```
+"dbus:autostart" autostart for alien service
