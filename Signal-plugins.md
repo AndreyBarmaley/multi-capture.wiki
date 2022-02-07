@@ -29,7 +29,7 @@ json config:
 "dbus:name": "org.test.dbus",
 "dbus:object": "/org/test/dbus/object",
 "dbus:interface": "org.test.dbus.interface",
-"#dbus:autostart": "run_service",
+"#dbus:autostart": "method_or_signal",
 "dbus:signals": [ "take_snapshot1", "take_snapshot2", "take_snapshot3" ]
 ```
 
