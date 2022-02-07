@@ -25,7 +25,7 @@ json config:
 "type": "signal_dbus_event",
 "debug": true,
 "delay": 100,
-"dbus:system": true,
+"dbus:system": false,
 "dbus:name": "org.test.dbus",
 "dbus:object": "/org/test/dbus/object",
 "dbus:interface": "org.test.dbus.interface",
