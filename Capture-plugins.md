@@ -88,10 +88,10 @@ json config:
 "type": "capture_script",
 "debug": false,
 "exec": "/var/tmp/capture-get.sh",
-"result": "/var/tmp/capture-res.ppm",
 "tick": 3000,
 "scale": true
 ```
 
 description:  
 this plugin is used to get images from external script.
+the script should return the path to the image file.
