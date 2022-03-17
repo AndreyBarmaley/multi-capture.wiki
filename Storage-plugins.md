@@ -3,7 +3,7 @@ json config:
 ```
 "type": "storage_file",
 "debug": true,
-"signals": [ "mouse:tick", "takeSnapshot" ],
+"signals": [ "mouse:click", "takeSnapshot" ],
 "overwrite": false,
 "format:description": "strftime",
 "format": "/var/tmp/%Y%m%d_%H%M%S.png"
