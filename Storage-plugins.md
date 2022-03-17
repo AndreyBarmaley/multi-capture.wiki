@@ -3,6 +3,7 @@ json config:
 ```
 "type": "storage_file",
 "debug": true,
+"signals": [ "mouse:tick", "takeSnapshot" ],
 "overwrite": false,
 "format:description": "strftime",
 "format": "/var/tmp/%Y%m%d_%H%M%S.png"
@@ -16,6 +17,7 @@ json config:
 ```
 "type": "storage_script",
 "debug": false,
+"signals": [ ],
 "exec": "/path/to/script-store.sh",
 "image": "/path/to/capture-store.ppm"
 ```
