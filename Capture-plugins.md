@@ -72,7 +72,7 @@ json config:
 ```
 "type": "capture_image",
 "debug": false,
-"file": "/var/tmp/image.png",
+"image": "/var/tmp/image.png",
 "tick": 3000,
 "static": false,
 "lock": "/var/tmp/image.lock",
