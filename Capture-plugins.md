@@ -67,6 +67,21 @@ json config:
 description:  
 this plugin is used to get images from DeckLink API.
 
+### capture_vnc
+json config:  
+```
+"type": "capture_vnc",
+"debug": false,
+"host": "remotehost",
+"port": 5905,
+"password": "remotepass",
+"init:timeout": 5000,
+"scale": true
+```
+
+description:  
+this plugin is used to get remote vnc screen.
+
 ### capture_image
 json config:  
 ```
