@@ -12,6 +12,18 @@ json config:
 description:  
 this plugin saves the image. service words also work for formatting: ${uid}, ${pid}, ${user}, ${home}, ${label}.
 
+### storage_vnc
+json config:  
+```
+"type": "storage_vnc",
+"debug": false,
+"port": 5905,
+"password": "remotepass"
+```
+
+description:  
+this plugin streamed to vnc.
+
 ### storage_script
 json config:  
 ```
