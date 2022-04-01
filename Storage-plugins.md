@@ -16,9 +16,12 @@ this plugin saves the image. service words also work for formatting: ${uid}, ${p
 json config:  
 ```
 "type": "storage_vnc",
+"signals":  [ "tick:1" ],
 "debug": false,
 "port": 5905,
-"password": "remotepass"
+"noauth": false,
+"password": "remotepass",
+"#passfile": ""
 ```
 
 description:  
