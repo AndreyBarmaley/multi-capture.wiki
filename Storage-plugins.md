@@ -2,11 +2,10 @@
 json config:  
 ```
 "type": "storage_file",
-"debug": true,
+"debug": 1,
 "signals": [ "mouse:click", "takeSnapshot" ],
 "overwrite": false,
-"format:description": "strftime",
-"format": "/var/tmp/%Y%m%d_%H%M%S.png"
+"filename": "/var/tmp/%Y%m%d_%H%M%S.png"
 ```
 
 description:  
@@ -17,7 +16,7 @@ json config:
 ```
 "type": "storage_vnc",
 "signals":  [ "tick:1" ],
-"debug": false,
+"debug": 0,
 "port": 5905,
 "noauth": false,
 "password": "remotepass",
@@ -31,10 +30,10 @@ this plugin streamed to vnc.
 json config:  
 ```
 "type": "storage_script",
-"debug": false,
+"debug": 0,
 "signals": [ ],
 "exec": "/path/to/script-store.sh",
-"image": "/path/to/capture-store.ppm"
+"filename": "/path/to/capture-store.png"
 ```
 
 description:  
