@@ -11,6 +11,22 @@ json config:
 description:  
 this plugin saves the image. service words also work for formatting: ${uid}, ${pid}, ${user}, ${home}, ${label}.
 
+### storage_video
+json config:  
+```
+"type": "storage_video",
+"debug": 1,
+"signals": [ "mouse:click", "takeSnapshot" ],
+"#record:format": "avi",
+"#record:fps": 25,
+"#record:sec": 0,
+"#record:geometry": [0, 0],
+"filename": "/var/tmp/%Y%m%d_%H%M%S.avi"
+```
+
+description:  
+this plugin saves the ffmpeg video. service words also work for formatting: ${uid}, ${pid}, ${user}, ${home}, ${label}.
+
 ### storage_vnc
 json config:  
 ```
