@@ -7,7 +7,7 @@
 json config:  
 ```
 "type": "signal_input_event",
-"debug": true,
+"debug": 1,
 "device": "/dev/input/event15",
 "delay": 100,
 "event:type": 1,
@@ -23,7 +23,7 @@ this plugin creates a signal from the Linux inputs.
 json config:  
 ```
 "type": "signal_dbus_event",
-"debug": true,
+"debug": 1,
 "delay": 100,
 "dbus:system": false,
 "dbus:name": "org.test.dbus",
