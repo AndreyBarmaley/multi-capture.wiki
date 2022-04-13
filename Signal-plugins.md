@@ -40,3 +40,17 @@ dbus-send --system --type=signal \
           --dest=org.test.dbus /org/test/dbus/object org.test.dbus.take_snapshot1
 ```
 "dbus:autostart" autostart for alien service
+
+### signal_gui_button
+json config:  
+```
+"type": "signal_gui_button",
+"debug": 1,
+"signal:button": "pushButton123",
+"image:press": "button1.png",
+"image:release": "button2.png",
+"position": [ 10, 10 ]
+```
+
+description:  
+this plugin creates a gui button on screen with custom signals.
