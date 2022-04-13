@@ -2,13 +2,13 @@
 json config:  
 ```
 "type": "capture_ffmpeg",
-"debug": false,
+"debug": 0,
 "device": "/dev/video0",
 "format": "video4linux2",
 "video4linux2:size": [640, 480],
 "video4linux2:standard": "PAL",
 "video4linux2:input": "s-video",
-"tick": 30,
+"frames:sec": 25,
 "scale": true
 ```
 
@@ -19,11 +19,10 @@ this plugin is used to get images via the ffmpeg API.
 json config:  
 ```
 "type": "capture_ffmpeg",
-"debug": true,
+"debug": 4,
 "device": "rtsp://kkm-videocam:554/live1.sdp",
 "format": "rtsp",
 "init:timeout": 5000,
-"tick": 300,
 "scale": true
 ```
 
@@ -31,9 +30,8 @@ json config:
 json config:  
 ```
 "type": "capture_fireware",
-"debug": true,
+"debug": 1,
 "guid": "auto",
-"tick": 30,
 "scale": true
 ```
 
@@ -44,8 +42,7 @@ this plugin is used to get images from fireware stream.
 json config:  
 ```
 "type": "capture_flycap",
-"debug": false,
-"tick": 50,
+"debug": 0,
 "device": 0,
 "scale": true
 ```
@@ -57,8 +54,7 @@ this plugin is used to get images from FlyCaplture API.
 json config:  
 ```
 "type": "capture_decklink",
-"debug": false,
-"tick": 50,
+"debug": 0,
 "device": 0,
 "connection": "hdmi",
 "scale": true
@@ -71,7 +67,7 @@ this plugin is used to get images from DeckLink API.
 json config:  
 ```
 "type": "capture_vnc",
-"debug": false,
+"debug": 0,
 "host": "remotehost",
 "port": 5905,
 "password": "remotepass",
@@ -86,9 +82,9 @@ this plugin is used to get remote vnc screen.
 json config:  
 ```
 "type": "capture_image",
-"debug": false,
+"debug": 0,
 "image": "/var/tmp/image.png",
-"tick": 3000,
+"frames:sec": 1,
 "static": false,
 "lock": "/var/tmp/image.lock",
 "scale": true
@@ -101,9 +97,9 @@ this plugin is used to get images from the local storage.
 json config:  
 ```
 "type": "capture_script",
-"debug": false,
+"debug": 0,
 "exec": "/var/tmp/capture-get.sh",
-"tick": 3000,
+"frames:sec": 1,
 "scale": true
 ```
 
