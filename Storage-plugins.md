@@ -5,6 +5,8 @@ json config:
 "debug": 1,
 "signals": [ "mouse:click", "takeSnapshot" ],
 "overwrite": false,
+"deinterlace": false,
+"#scale": [ 640, 480 ],
 "filename": "/var/tmp/%Y%m%d_%H%M%S.png"
 ```
 
